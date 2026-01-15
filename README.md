@@ -39,7 +39,6 @@ Database:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oochucha&layout=compact&theme=tokyonight" />
 </p>
 
-[![roadmap.sh](https://roadmap.sh/card/tall/696935a4cfbef9e276787df4?variant=dark)](https://roadmap.sh)
 
 📫 **Let’s Connect**  
 [📧 Email Me](mailto:talk2osama0595@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/osamaayaz/)
